@@ -18,14 +18,9 @@ Berikut adalah tampilan dari aplikasi RestoranKu:
 
 | Home Screen | Menu Screen | Detail Menu |
 |:---:|:---:|:---:|
-| ![Home]([screenshots/home](https://drive.google.com/file/d/1XOscFBALLXu_p2oQeJoJwBfb0-tQC7K8/view?usp=sharing).png) 
-|![Menu]([screenshots/menu](https://drive.google.com/file/d/16l6ZAOl3BTaiq_2kjngSs_5HdiHtqGO4/view?usp=drive_link).png) 
-| ![Detail]([screenshots/detail](https://drive.google.com/file/d/1SGt_sh9A_Oe0_nLBw3QblCK2s_q14e5c/view?usp=sharing).png)
-
-| Profil Screen | Edit Profil | Splash Screen |
-|:---:|:---:|:---:|
-| ![Profil]([screenshots/profil](https://drive.google.com/file/d/1D4GWL5AMdn3g4ymhQSmN85W-kBkrGqir/view?usp=sharing).png) 
-|![Edit Profil]([screenshots/edit_profil](https://drive.google.com/file/d/10HK1OUxdn78E-gZyWRZjBB830wEr-diL/view?usp=sharing).png) 
+[screenshots/home](https://drive.google.com/file/d/1XOscFBALLXu_p2oQeJoJwBfb0-tQC7K8/view?usp=sharing)|[screenshots/menu](https://drive.google.com/file/d/16l6ZAOl3BTaiq_2kjngSs_5HdiHtqGO4/view?usp=drive_link) | [screenshots/detail](https://drive.google.com/file/d/1SGt_sh9A_Oe0_nLBw3QblCK2s_q14e5c/view?usp=sharing)
+| Profil Screen | Edit Profil 
+| [screenshots/profil](https://drive.google.com/file/d/1D4GWL5AMdn3g4ymhQSmN85W-kBkrGqir/view?usp=sharing)|[screenshots/edit_profil](https://drive.google.com/file/d/10HK1OUxdn78E-gZyWRZjBB830wEr-diL/view?usp=sharing) 
 
 
 ## 🛠️ Teknologi yang Digunakan
